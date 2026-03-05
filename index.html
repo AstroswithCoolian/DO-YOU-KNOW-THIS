@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FINAL PROJECT </title>
+    <style> body{
+    font-family: cursive;
+    margin:0;
+    animation:Sarah1 6s infinite;
+    }
+    @keyframes Sarah1{
+        0%{ background-color:lightskyblue;}
+         25%{ background-color:cornflowerblue;}
+          50%{ background-color:lightblue;}
+           75%{ background-color:lightsteelblue;}
+            100%{ background-color:snow;}
+    }
+#div1{
+    background-image:url(https://img.freepik.com/premium-vector/abstract-wave-line-landing-page-background-design_657162-389.jpg) ;
+    background-size:cover;
+    background-repeat: no-repeat;
+    height:400px;
+    padding-top:30px;
+}
+a{
+    color:black;
+    text-decoration:0;
+    font-weight:bold;
+}
+table{
+    width:100%;
+    text-align: center;
+    font-size:20px;
+}
+h2{
+    text-align:center;
+    margin-top:20px;
+    animation:Sarah 6s infinite alternate;
+}
+@keyframes Sarah{
+    from{
+        font-size:20px;
+        color:cornflowerblue;
+    }
+    to{
+    font-size:25px;
+    color:lightsteelblue;
+    }
+}
+#welcome{
+    text-align:center;
+    color:black;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.quiz-part{
+    display:flex;
+    justify-content: space-around;
+    gap:25px;
+    padding:40px;
+    flex-wrap: wrap;
+    background-color:midnightblue;
+}
+.quiz-card{
+    width: 32%;
+    text-align: center;
+    font-size:18px;
+    box-shadow:10px 10px 10px snow;
+    background:cornflowerblue;
+    overflow:hidden;
+}
+.quiz-card img{
+    width:90%;
+    height: auto;
+    border-radius: 7px;
+}
+.quiz-card p{
+    text-align: justify;
+    padding:10px;
+    font-size:18px;
+}
+.quiz-card button{
+    padding:10px 25px;
+    background-color:lightskyblue;
+    cursor: pointer ;
+    margin:10px;
+    font-size:18px;
+}
+.quizbox{
+    text-align: center;
+    font:20px;
+    margin:30px;
+    padding:20px;
+    border-radius: 10px;
+    display: none;
+}</style>
+</head>
+<body onload="register()">
+<div id="div1">
+<table>
+<tr>
+<th> <a href="#">HOME! </a> </th>  
+<th> <a href="#">MATH! </a> </th>     
+<th> <a href="#">SCIENCE! </a> </th>     
+<th> <a href="#">GENERAL KNOWLEDGE! </a> </th> 
+<th> <a href="#">ABOUT MAKER! </a> </th>     
+</tr>
+</table>
+<h1 style="padding:50px; text-aglin:center; opacity:0.3;">QUIZZZZZ!! </h1>
+<div>
+<h2> Your name is down below </h2>
+<p id="welcome"> </p>
+<div class="quiz-part">
+
+<div class="quiz-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjUf7NeMBrPfslnOs0UqH6MnmumCC-6F9c4g&s" alt="">
+<p> A quiz acts as a fun way to test memory, learn new facts, and encourage friendly competition.</p>
+<button onclick="showgk()">Start -GENERAL KNOWLEDGE- Quiz</button>
+</div>
+
+<div class="quiz-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE0wIQx4jw8PxnSmFbUz71v8gsvXFBCJbosw&s" alt="">
+<p>This interactive science quiz for kids is a fun, engaging way to boost curiosity and test knowledge across biology, earth science, and space. Featuring multiple-choice questions suitable for various ages, this, game-based learning experience reinforces concepts like photosynthesis, the solar system, and animal habitats while fostering critical thinking. </p>
+<button onclick="showscience()">Start -Science- Quiz</button>
+</div>
+
+<div class="quiz-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSajsqjGXZgBU1LOb4hjr5A3bFlFX8A7wF2sA&s" alt="">
+<p>Engaging math quizzes for kids help build confidence, fluency, and problem-solving skills through fun, interactive, and age-appropriate challenges. Covering topics from basic addition and shape recognition to multiplication, division, and fractions, these quizzes use games, visual models, and word problems to make math enjoyable and less intimidating. </p>
+<button onclick="showmath()">Start -Math quiz- Quiz</button>
+</div>
+</div>
+
+<div class="quizbox" id="gkquiz"> 
+<h2>GENERAL KNOWLEDGE </h2>
+<p>1. What number planet is Earth?? :) </p>
+<button onclick="wronganswer()">  1  </button>
+<button onclick="rightanswer()">  3  </button>
+<p>2. First cloned Animal?? :) </p>
+<button onclick="wronganswer()">  cow  </button>
+<button onclick="rightanswer()">  sheep  </button>
+<p>3. Most abundant element?? :) </p>
+<button onclick="wronganswer()">  water  </button>
+<button onclick="rightanswer()">  hydrogen  </button>
+<button onclick="wronganswer()">  oxygen  </button>
+</div>
+
+
+<div class="quizbox" id="sciencequiz"> 
+<h2>SCIENCE </h2>
+<p>1. Approximately how long does it take for light to travel from the sun to Earth?? :) </p>
+<button onclick="wronganswer()">  9 minutes  </button>
+<button onclick="rightanswer()">  8 minutes  </button>
+<p>2. Which blood type is considered the universal donor?? :) </p>
+<button onclick="rightanswer()">  O-negative  </button>
+<button onclick="wronganswer()">  O-positive  </button>
+<p>3. What is the center of an atom called?? :) </p>
+<button onclick="rightanswer()">  nucleus  </button>
+<button onclick="wronganswer()">  proton </button>
+<button onclick="wronganswer()">  neutron  </button>
+<button onclick="wronganswer()"> electron </button>
+</div>
+
+
+<div class="quizbox" id="mathquiz"> 
+<h2> MATH </h2>
+<p>1. 1+1=?? :) </p>
+<button onclick="rightanswer()">  2  </button>
+<button onclick="wronganswer()">  3  </button>
+<p>2. What is the square root of 1?? :) </p>
+<button onclick="wronganswer()">  0  </button>
+<button onclick="rightanswer()">  1  </button>
+<p>3. A car is valued at $7700 and decreases in value by 2/7. What is the new value?? :) </p>
+<button onclick="rightanswer()">  5500  </button>
+<button onclick="wronganswer()">  7000  </button>
+<button onclick="wronganswer()">  55000  </button>
+</div>
+<script>
+function register(){
+    let name = prompt("register you name for the quiz!");
+    if(name==null){
+        name = "guest";
+    }
+    document.getElementById("welcome").innerHTML = "Hello " + name + ", Welcome to Tech Learner. Your name is now registered.";
+    document.getElementById("div1").style.backgroundImage =
+
+                "url('https://img.freepik.com/free-vector/question-marks-background_78370-2896.jpg?semt=ais_hybrid&w=740&q=80')";
+}
+function rightanswer(){
+alert("Correct Answer Good Job");
+}
+function wronganswer(){
+alert("Wrong Answer Please Try Again");
+}
+function showgk(){
+    hideall();
+    document.getElementById("gkquiz").style.display = "block";
+}
+function showscience(){
+    hideall();
+    document.getElementById("sciencequiz").style.display = "block";
+}
+function showmath(){
+    hideall();
+    document.getElementById("mathquiz").style.display = "block";
+}
+function hideall(){
+    document.getElementById("gkquiz").style.display = "none";
+    document.getElementById("sciencequiz").style.display = "none";
+    document.getElementById("mathquiz").style.display = "none";
+}
+</script>
+</body>
+</html>
